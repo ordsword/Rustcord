@@ -1,0 +1,6 @@
+{
+  "name": "discord",
+  "productName": "Discord",
+  "main": "main.cjs",
+  "private": true
+}
